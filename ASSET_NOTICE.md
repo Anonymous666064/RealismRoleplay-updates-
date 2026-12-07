@@ -5,7 +5,7 @@ affiliated with, endorsed by, or sponsored by Activision, Treyarch, Microsoft,
 Anthropic, or any of their subsidiaries or partners.
 
 The repository's MIT license applies only to original code and documentation
-whose copyright is held by the project's contributors. It does **not** grant a
+whose copyright is held by the project's contributors. It does grant a
 license to third-party material, including exported or derived maps, models,
 textures, artwork, animation, audio, fonts, names, logos, or other game assets.
 Those materials remain subject to their owners' rights and any terms that
@@ -20,4 +20,4 @@ license.
 
 Rights holders can request review or removal through a private GitHub security
 advisory or the contact options on
-[the maintainer's GitHub profile](https://github.com/luckeyfaraday).
+[the maintainer's GitHub profile](https://github.com/Anonymous666064).
