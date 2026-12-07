@@ -1,13 +1,13 @@
 # Claude of Duty: Vibe Slops II
 
-[![CI](https://github.com/luckeyfaraday/claude-of-duty/actions/workflows/ci.yml/badge.svg)](https://github.com/luckeyfaraday/claude-of-duty/actions/workflows/ci.yml)
+[![CI](/)](/)
 [![License: MIT](https://img.shields.io/badge/code-MIT-7fffc4.svg)](LICENSE)
-[![Play](https://img.shields.io/badge/play-online-7fffc4.svg)](https://vibeslops.luckeysystems.com/)
+[![Play](https://img.shields.io/badge/play-online-7fffc4.svg)](/)
 
 A browser-based Three.js first-person shooter played on the Black Ops II
 Hijacked map export, with capsule collision and a baked Recast navigation mesh.
 
-**[Play Claude of Duty](https://vibeslops.luckeysystems.com/)**
+**[Play Claude of Duty](/)**
 
 > [!IMPORTANT]
 > This is an unofficial, non-commercial fan project. It is not affiliated with,
@@ -20,7 +20,7 @@ Hijacked map export, with capsule collision and a baked Recast navigation mesh.
 ## Give a shout-out
 
 If you use this code, learn from it, stream it, or build something with it,
-please shout out **[Luckey Faraday (@luckeyfaraday)](https://github.com/luckeyfaraday)**
+please shout out **[Anonymous666064 (@Anonymous666064)](/)**
 and link back to this repository. That credit is sincerely appreciated and
 helps people find the original project. The request is not an extra restriction
 on the MIT license; the license's copyright and permission notice still needs
