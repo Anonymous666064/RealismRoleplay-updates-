@@ -2,7 +2,7 @@
   "name": "claude-of-duty",
   "version": "1.0.0",
   "private": true,
-  "description": "Claude of Duty: Vibe Slops II — a browser-based Three.js shooter on the Hijacked map export.",
+  "description": "...",
   "scripts": {
     "ai:game": "node .tools/ai-game.mjs",
     "ai:state": "node .tools/ai-game.mjs state",
@@ -24,7 +24,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/luckeyfaraday/claude-of-duty.git"
+    "url": "/"
   },
   "keywords": [
     "threejs",
@@ -33,16 +33,16 @@
     "game-ai",
     "recast-navigation"
   ],
-  "author": "Luckey Faraday",
+  "author": "Anonymous666064",
   "license": "MIT",
   "engines": {
     "node": ">=22"
   },
   "type": "module",
   "bugs": {
-    "url": "https://github.com/luckeyfaraday/claude-of-duty/issues"
+    "url": "/"
   },
-  "homepage": "https://vibeslops.luckeysystems.com/",
+  "homepage": "/",
   "dependencies": {
     "@netlify/blobs": "^11.0.2",
     "@recast-navigation/core": "0.43.1",
