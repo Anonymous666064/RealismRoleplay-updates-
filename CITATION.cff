@@ -1,13 +1,13 @@
 cff-version: 1.2.0
-message: "If you use this project, please cite it and shout out @luckeyfaraday."
+message: "If you use this project, please cite it and shout out @Anonymous666064."
 title: "Claude of Duty: Vibe Slops II"
 type: software
 authors:
-  - family-names: Faraday
-    given-names: Luckey
-    alias: luckeyfaraday
-repository-code: "https://github.com/luckeyfaraday/claude-of-duty"
-url: "https://vibeslops.luckeysystems.com/"
+  - family-names: Anonymous666064
+    given-names: Anonymous666064
+    alias: Anonymous666064
+repository-code: "https://github.com/Anonymous666064/"
+url: "/"
 license: MIT
 version: 1.0.0
 date-released: 2026-09-02
